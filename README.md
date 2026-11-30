@@ -62,4 +62,5 @@ There are 8 questions. Some are multiple choice and some I type. Each answer get
 
 I learn best by practicing and getting instant feedback, so a quiz with my own file names helps me remember how links and paths work.
 
-**Classmate tester:** None
+**Classmate tester:** Charity 
+
